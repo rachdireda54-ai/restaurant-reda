@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Reda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🍔 Restaurant Reda</h1>
+    <p class="slogan">Marhba bikom f Restaurant Reda</p>
+
+    <h2>Menu</h2>
+    
+    <ul class="menu-list">
+        <li>
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=300" alt="Pizza">
+            <span>Pizza - 50 DH</span>
+        </li>
+        <li>
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=300" alt="Tacos">
+            <span>Tacos - 40 DH</span>
+        </li>
+        <li>
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=300" alt="Burger">
+            <span>Burger - 45 DH</span>
+        </li>
+        <li>
+            <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400alt="Coca">
+            <span>Coca - 10 DH</span>
+        </li>
+    </ul>
+
+    <button id="btn-commande-principal">Commande maintenant</button>
+
+    <div id="formulaire-commande">
+        <h3>Demander votre repas:</h3>
+        
+        <input type="text" id="nom-client" placeholder="Votre Nom" required>
+        <input type="text" id="tel-client" placeholder="Numéro de téléphone">
+
+        <div class="choix-item">
+            <label><input type="checkbox" id="check-pizza"> 🍕 Pizza (50 DH)</label>
+            <input type="number" id="qte-pizza" min="0" value="0">
+        </div>
+
+        <div class="choix-item">
+            <label><input type="checkbox" id="check-tacos"> 🌮 Tacos (40 DH)</label>
+            <input type="number" id="qte-tacos" min="0" value="0">
+        </div>
+
+        <div class="choix-item">
+            <label><input type="checkbox" id="check-burger"> 🍔 Burger (45 DH)</label>
+            <input type="number" id="qte-burger" min="0" value="0">
+        </div>
+
+        <div class="choix-item">
+            <label><input type="checkbox" id="check-coca"> 🥤 Coca (10 DH)</label>
+            <input type="number" id="qte-coca" min="0" value="0">
+        </div>
+
+        <button type="button" id="btn-confirmer" onclick="validerCommande()">Confirmer l'achat</button>
+    </div>
+
+    <div id="ticket-facture"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
